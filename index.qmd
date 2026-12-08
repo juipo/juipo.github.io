@@ -1,0 +1,58 @@
+---
+title: "Juipo"
+---
+
+::: {#retro-window}
+
+::: {.win-window}
+::: {.titlebar}
+::: {.tb-icon}
+`[*]`
+:::
+::: {.tb-title}
+Juipo's Cool Compiler — https://juipo.cc
+:::
+::: {.tb-buttons}
+[`_`]{.tb-btn} [`□`]{.tb-btn} [`X`]{.tb-btn}
+:::
+:::
+
+::: {.win-body}
+::: {.win-sidebar}
+::: {.sidebar-label}
+juipo.cc network
+:::
+
+::: {.sidebar-panel}
++ [Home](https://juipo.cc)
+:::
+
+::: {.sidebar-label}
+elsewhere
+:::
+
+::: {.sidebar-panel}
++ [github](https://github.com/juipo)
+:::
+:::
+
+::: {.win-main}
+# Juipo's Cool Compiler
+
+A Dedicated space for Juipo's projects.
+:::
+:::
+
+::: {.statusbar}
+::: {.sb-cell}
+[`7v7`]{#status-msg}
+:::
+::: {.sb-cell .grow}
+juipo.cc
+:::
+::: {.sb-cell}
+[ONLINE]{#status-lamp}
+:::
+:::
+:::
+:::

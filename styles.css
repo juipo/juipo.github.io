@@ -1,0 +1,297 @@
+/* ============================================================
+   Juipo's Cool Compiler — retro Win98 / CDE styling
+   Palette (blessing.txt):
+     #74569b  deep purple
+     #96fbc7  mint
+     #f7ffae  pale yellow
+     #ffb3cb  pink
+     #d8bfd8  thistle
+   Light mode: colors ordered light -> dark.
+   Dark mode:  reversed (dark -> light).
+   ============================================================ */
+
+:root {
+  /* light theme */
+  --c-bg:        #f7ffae;
+  --c-surface:   #96fbc7;
+  --c-mid:       #d8bfd8;
+  --c-accent:    #ffb3cb;
+  --c-ink:       #74569b;
+  --bevel-light: #ffffff;
+  --bevel-dark:  #74569b;
+  --titlebar-a:  #74569b;
+  --titlebar-b:  #d8bfd8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* dark theme = palette reversed */
+    --c-bg:        #74569b;
+    --c-surface:   #ffb3cb;
+    --c-mid:       #d8bfd8;
+    --c-accent:    #96fbc7;
+    --c-ink:       #f7ffae;
+    --bevel-light: #d8bfd8;
+    --bevel-dark:  #2a1d3d;
+    --titlebar-a:  #96fbc7;
+    --titlebar-b:  #74569b;
+  }
+}
+
+/* When Quarto's explicit dark theme is active (toggle) */
+[data-bs-theme="dark"] {
+  --c-bg:        #74569b;
+  --c-surface:   #ffb3cb;
+  --c-mid:       #d8bfd8;
+  --c-accent:    #96fbc7;
+  --c-ink:       #f7ffae;
+  --bevel-light: #d8bfd8;
+  --bevel-dark:  #2a1d3d;
+  --titlebar-a:  #96fbc7;
+  --titlebar-b:  #74569b;
+}
+
+html, body {
+  background: var(--c-bg);
+  color: var(--c-ink);
+}
+
+body {
+  font-family: "MS Sans Serif", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 15px;
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1rem;
+}
+
+/* hide the standard quarto scaffolding — we build our own window */
+#quarto-header, #quarto-back-to-top { display: none !important; }
+
+.quarto-container, .page-columns, .page-rows-contents, main.content {
+  max-width: none;
+  width: auto;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: none;
+}
+
+body.nav-fixed #quarto-header { display: none !important; }
+
+/* ---------- the big desktop window ---------- */
+
+.win-window {
+  width: 100%;
+  max-width: 860px;
+  background: var(--c-surface);
+  border: 2px solid;
+  border-color: var(--bevel-light) var(--bevel-dark) var(--bevel-dark) var(--bevel-light);
+  box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.35);
+}
+
+.titlebar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: linear-gradient(90deg, var(--titlebar-a), var(--titlebar-b));
+  color: var(--c-bg);
+  font-weight: bold;
+  padding: 4px 6px;
+  border-bottom: 2px solid;
+  border-color: var(--bevel-dark) var(--bevel-light) var(--bevel-light) var(--bevel-dark);
+}
+
+.titlebar .tb-icon {
+  font-family: monospace;
+  font-weight: bold;
+}
+
+.titlebar .tb-title {
+  flex: 1;
+  text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.4);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tb-buttons {
+  display: flex;
+  gap: 3px;
+}
+
+.tb-buttons span {
+  display: inline-block;
+  width: 18px;
+  height: 16px;
+  line-height: 13px;
+  text-align: center;
+  font-size: 10px;
+  font-weight: bold;
+  font-family: "MS Sans Serif", Tahoma, sans-serif;
+  background: var(--c-mid);
+  color: var(--c-ink);
+  border: 2px solid;
+  border-color: var(--bevel-light) var(--bevel-dark) var(--bevel-dark) var(--bevel-light);
+  cursor: default;
+}
+
+/* ---------- body of the window ---------- */
+
+.win-body {
+  display: flex;
+  align-items: stretch;
+}
+
+.win-sidebar {
+  width: 200px;
+  flex-shrink: 0;
+  padding: 10px;
+  background: var(--c-mid);
+  border-right: 2px solid;
+  border-color: var(--bevel-dark) var(--bevel-light) var(--bevel-light) var(--bevel-dark);
+}
+
+.win-main {
+  flex: 1;
+  padding: 16px 20px 24px;
+  min-width: 0;
+}
+
+.sidebar-label {
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0 0 6px;
+  color: var(--c-ink);
+}
+
+.sidebar-panel {
+  border: 2px solid;
+  border-color: var(--bevel-dark) var(--bevel-light) var(--bevel-light) var(--bevel-dark);
+  background: var(--c-bg);
+  padding: 8px;
+  margin-bottom: 12px;
+}
+
+.sidebar-panel ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sidebar-panel li {
+  margin: 2px 0;
+}
+
+.sidebar-panel a {
+  display: block;
+  color: var(--c-ink);
+  text-decoration: none;
+  padding: 2px 4px;
+  border: 1px solid transparent;
+}
+
+.sidebar-panel a:hover {
+  background: var(--c-accent);
+  border: 1px dotted var(--c-ink);
+}
+
+/* ---------- typography & content bits ---------- */
+
+.win-main h1, .win-main h2, .win-main h3 {
+  color: var(--c-ink);
+  font-weight: bold;
+  margin-top: 0.6em;
+}
+
+.win-main h1 {
+  font-size: 1.5em;
+  border-bottom: 2px solid var(--c-ink);
+  padding-bottom: 4px;
+}
+
+.win-main a {
+  color: var(--c-ink);
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.win-main a:hover {
+  background: var(--c-accent);
+}
+
+.win-main code {
+  background: var(--c-mid);
+  color: var(--c-ink);
+  border: 1px solid var(--bevel-dark);
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.9em;
+}
+
+.win-main pre {
+  background: var(--c-mid);
+  border: 2px solid;
+  border-color: var(--bevel-dark) var(--bevel-light) var(--bevel-light) var(--bevel-dark);
+}
+
+.win-main pre code { border: none; background: none; }
+
+blockquote {
+  border-left: 6px solid var(--c-accent);
+  background: var(--c-bg);
+  padding: 6px 12px;
+}
+
+/* chunky retro buttons (used in content) */
+.btn-98 {
+  display: inline-block;
+  background: var(--c-mid);
+  color: var(--c-ink);
+  font-weight: bold;
+  text-decoration: none;
+  padding: 4px 14px;
+  border: 2px solid;
+  border-color: var(--bevel-light) var(--bevel-dark) var(--bevel-dark) var(--bevel-light);
+}
+
+.btn-98:active {
+  border-color: var(--bevel-dark) var(--bevel-light) var(--bevel-light) var(--bevel-dark);
+}
+
+/* ---------- status bar ---------- */
+
+.statusbar {
+  display: flex;
+  gap: 6px;
+  padding: 3px 6px;
+  background: var(--c-mid);
+  border-top: 2px solid;
+  border-color: var(--bevel-dark) var(--bevel-light) var(--bevel-light) var(--bevel-dark);
+  font-size: 12px;
+}
+
+.statusbar .sb-cell {
+  border: 1px solid;
+  border-color: var(--bevel-dark) var(--bevel-light) var(--bevel-light) var(--bevel-dark);
+  padding: 1px 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.statusbar .sb-cell.grow { flex: 1; }
+
+.statusbar a { color: var(--c-ink); font-weight: bold; }
+
+/* ---------- small screens ---------- */
+
+@media (max-width: 640px) {
+  .win-body { flex-direction: column; }
+  .win-sidebar {
+    width: auto;
+    border-right: none;
+    border-bottom: 2px solid;
+    border-color: var(--bevel-dark) var(--bevel-light) var(--bevel-light) var(--bevel-dark);
+  }
+}

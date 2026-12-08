@@ -1,0 +1,18 @@
+project:
+  type: website
+  resources:
+    - CNAME
+
+website:
+  title: "Juipo's Cool Compiler"
+  site-url: https://juipo.cc
+  description: "Juipo's Cool Compiler — the home of JUIPO at juipo.cc"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: cosmo-dark
+    css: styles.css
+    toc: false
+    code-copy: false

@@ -1,0 +1,61 @@
+---
+title: "About"
+---
+
+::: {#retro-window}
+
+::: {.win-window}
+::: {.titlebar}
+::: {.tb-icon}
+`[*]`
+:::
+::: {.tb-title}
+About — Juipo's Cool Compiler — https://juipo.cc
+:::
+::: {.tb-buttons}
+[`_`]{.tb-btn} [`□`]{.tb-btn} [`X`]{.tb-btn}
+:::
+:::
+
+::: {.win-body}
+::: {.win-sidebar}
+::: {.sidebar-label}
+juipo.cc network
+:::
+
+::: {.sidebar-panel}
++ [Home](https://juipo.cc)
++ [www.juipo.cc](https://www.juipo.cc)
++ [code.juipo.cc](https://code.juipo.cc)
++ [blog.juipo.cc](https://blog.juipo.cc)
+:::
+
+::: {.sidebar-label}
+elsewhere
+:::
+
+::: {.sidebar-panel}
++ [quarto.org](https://quarto.org)
+:::
+:::
+
+::: {.win-main}
+# About
+
+About this site — it lives at [juipo.cc](https://juipo.cc).
+:::
+:::
+
+::: {.statusbar}
+::: {.sb-cell}
+[`x.x`]{#status-msg}
+:::
+::: {.sb-cell .grow}
+juipo.cc — cool since day one
+:::
+::: {.sb-cell}
+[ONLINE]{#status-lamp}
+:::
+:::
+:::
+:::
