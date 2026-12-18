@@ -1,7 +1,3 @@
----
-title: "Juipo"
----
-
 ::: {#retro-window}
 
 ::: {.win-window}
@@ -10,7 +6,7 @@ title: "Juipo"
 `[*]`
 :::
 ::: {.tb-title}
-Juipo's Cool Compiler — https://juipo.cc
+Juipo's Cool Compiler
 :::
 ::: {.tb-buttons}
 [`_`]{.tb-btn} [`□`]{.tb-btn} [`X`]{.tb-btn}

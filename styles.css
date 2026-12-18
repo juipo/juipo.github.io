@@ -1,23 +1,23 @@
 /* ============================================================
    Juipo's Cool Compiler — retro Win98 / CDE styling
-   Palette (funtime5.txt), dark mode only:
-     #382b00  deep brown   — page background
-     #716cb0  purple       — window surface
-     #79e0cf  teal         — mid panels / bevels
-     #e07ab3  pink         — accent
-     #ffd090  peach        — ink / highlights
+   Palette (detectivebass.txt), dark mode only:
+     #160402  near-black brown — page background
+     #4c3012  dark brown      — window surface
+     #585931  olive           — mid panels
+     #b1954c  gold            — accent / bevel highlight
+     #efd98b  pale gold       — ink (max contrast)
    ============================================================ */
 
 :root {
-  --c-bg:        #382b00;
-  --c-surface:   #716cb0;
-  --c-mid:       #79e0cf;
-  --c-accent:    #e07ab3;
-  --c-ink:       #ffd090;
-  --bevel-light: #716cb0;
-  --bevel-dark:  #241b00;
-  --titlebar-a:  #716cb0;
-  --titlebar-b:  #e07ab3;
+  --c-bg:        #160402;
+  --c-surface:   #4c3012;
+  --c-mid:       #585931;
+  --c-accent:    #b1954c;
+  --c-ink:       #efd98b;
+  --bevel-light: #b1954c;
+  --bevel-dark:  #0a0200;
+  --titlebar-a:  #4c3012;
+  --titlebar-b:  #b1954c;
 }
 
 html, body {
@@ -63,7 +63,7 @@ body.nav-fixed #quarto-header { display: none !important; }
   align-items: center;
   gap: 0.5rem;
   background: linear-gradient(90deg, var(--titlebar-a), var(--titlebar-b));
-  color: var(--c-bg);
+  color: var(--c-ink);
   font-weight: bold;
   padding: 4px 6px;
   border-bottom: 2px solid;
@@ -163,6 +163,7 @@ body.nav-fixed #quarto-header { display: none !important; }
 
 .sidebar-panel a:hover {
   background: var(--c-accent);
+  color: #160402;
   border: 1px dotted var(--c-ink);
 }
 
@@ -188,6 +189,7 @@ body.nav-fixed #quarto-header { display: none !important; }
 
 .win-main a:hover {
   background: var(--c-accent);
+  color: #160402;
 }
 
 .win-main code {
