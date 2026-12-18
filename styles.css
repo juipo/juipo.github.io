@@ -1,54 +1,23 @@
 /* ============================================================
    Juipo's Cool Compiler — retro Win98 / CDE styling
-   Palette (blessing.txt):
-     #74569b  deep purple
-     #96fbc7  mint
-     #f7ffae  pale yellow
-     #ffb3cb  pink
-     #d8bfd8  thistle
-   Light mode: colors ordered light -> dark.
-   Dark mode:  reversed (dark -> light).
+   Palette (funtime5.txt), dark mode only:
+     #382b00  deep brown   — page background
+     #716cb0  purple       — window surface
+     #79e0cf  teal         — mid panels / bevels
+     #e07ab3  pink         — accent
+     #ffd090  peach        — ink / highlights
    ============================================================ */
 
 :root {
-  /* light theme */
-  --c-bg:        #f7ffae;
-  --c-surface:   #96fbc7;
-  --c-mid:       #d8bfd8;
-  --c-accent:    #ffb3cb;
-  --c-ink:       #74569b;
-  --bevel-light: #ffffff;
-  --bevel-dark:  #74569b;
-  --titlebar-a:  #74569b;
-  --titlebar-b:  #d8bfd8;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    /* dark theme = palette reversed */
-    --c-bg:        #74569b;
-    --c-surface:   #ffb3cb;
-    --c-mid:       #d8bfd8;
-    --c-accent:    #96fbc7;
-    --c-ink:       #f7ffae;
-    --bevel-light: #d8bfd8;
-    --bevel-dark:  #2a1d3d;
-    --titlebar-a:  #96fbc7;
-    --titlebar-b:  #74569b;
-  }
-}
-
-/* When Quarto's explicit dark theme is active (toggle) */
-[data-bs-theme="dark"] {
-  --c-bg:        #74569b;
-  --c-surface:   #ffb3cb;
-  --c-mid:       #d8bfd8;
-  --c-accent:    #96fbc7;
-  --c-ink:       #f7ffae;
-  --bevel-light: #d8bfd8;
-  --bevel-dark:  #2a1d3d;
-  --titlebar-a:  #96fbc7;
-  --titlebar-b:  #74569b;
+  --c-bg:        #382b00;
+  --c-surface:   #716cb0;
+  --c-mid:       #79e0cf;
+  --c-accent:    #e07ab3;
+  --c-ink:       #ffd090;
+  --bevel-light: #716cb0;
+  --bevel-dark:  #241b00;
+  --titlebar-a:  #716cb0;
+  --titlebar-b:  #e07ab3;
 }
 
 html, body {

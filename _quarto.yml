@@ -10,9 +10,7 @@ website:
 
 format:
   html:
-    theme:
-      light: cosmo
-      dark: cosmo-dark
+    theme: cosmo
     css: styles.css
     toc: false
     code-copy: false
