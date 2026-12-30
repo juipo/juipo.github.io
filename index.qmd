@@ -21,6 +21,7 @@ juipo.cc network
 
 ::: {.sidebar-panel}
 + [Home](https://juipo.cc)
++ [cauldron](https://cauldron.juipo.cc)
 :::
 
 ::: {.sidebar-label}
